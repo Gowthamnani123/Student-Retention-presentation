@@ -1,0 +1,204 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lessons Learned & Team Reflection | Student Success Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">Student Success Platform</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="problem.html" class="nav-link">Problem</a></li>
+                <li><a href="research.html" class="nav-link">Research</a></li>
+                <li><a href="solution.html" class="nav-link">Solution</a></li>
+                <li><a href="charter.html" class="nav-link">Charter</a></li>
+                <li><a href="architecture.html" class="nav-link">Architecture</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="ethics.html" class="nav-link">Ethics</a></li>
+                <li><a href="lessons.html" class="nav-link active">Lessons</a></li>
+                <li><a href="screenshots.html" class="nav-link">Screenshots</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1 class="hero-title">Lessons Learned</h1>
+            <h2 class="hero-subtitle">Team Reflection</h2>
+            <p class="hero-description">What we learned from building the Student Success Platform</p>
+        </div>
+    </section>
+
+    <!-- Lessons Content -->
+    <section class="summary-section">
+        <div class="container">
+            <div class="summary-content">
+                <h2 class="section-title">Technical Lessons</h2>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                    <div style="background: rgba(76, 175, 80, 0.1); border: 2px solid rgba(76, 175, 80, 0.5); border-radius: 12px; padding: 2rem;">
+                        <h3 style="color: #4CAF50; margin-bottom: 1rem;">✅ What Worked</h3>
+                        <ul style="color: var(--text-secondary); line-height: 2; padding-left: 1.5rem;">
+                            <li><strong>MongoDB flexibility:</strong> Document structure adapted easily as requirements evolved</li>
+                            <li><strong>Modular architecture:</strong> Separated frontend/backend enabled parallel development</li>
+                            <li><strong>Version control:</strong> GitHub branches prevented merge conflicts</li>
+                        </ul>
+                    </div>
+                    <div style="background: rgba(255, 152, 0, 0.1); border: 2px solid rgba(255, 152, 0, 0.5); border-radius: 12px; padding: 2rem;">
+                        <h3 style="color: #FF9800; margin-bottom: 1rem;">⚠️ What Was Challenging</h3>
+                        <ul style="color: var(--text-secondary); line-height: 2; padding-left: 1.5rem;">
+                            <li><strong>CORS configuration:</strong> Took time to properly configure cross-origin requests</li>
+                            <li><strong>Data synthesis:</strong> Creating realistic synthetic data required deep domain knowledge</li>
+                            <li><strong>Dashboard performance:</strong> Initial queries were slow; added database indexes</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <div style="background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border); border-radius: 12px; padding: 2rem; margin: 2rem 0;">
+                    <h3 style="color: var(--purple-light); font-size: 1.5rem; margin-bottom: 1rem;">What We'd Do Differently</h3>
+                    <ul style="color: var(--text-secondary); margin: 1rem 0; padding-left: 2rem; line-height: 2;">
+                        <li>Start with database schema design earlier</li>
+                        <li>Implement automated testing from the beginning</li>
+                        <li>Use TypeScript for better type safety</li>
+                        <li>Document decisions more thoroughly as we go</li>
+                    </ul>
+                </div>
+
+                <h2 class="section-title" style="margin-top: 3rem;">Collaboration Lessons</h2>
+                
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: 2rem; margin-top: 2rem;">
+                    <div style="background: rgba(76, 175, 80, 0.1); border: 2px solid rgba(76, 175, 80, 0.5); border-radius: 12px; padding: 2rem;">
+                        <h3 style="color: #4CAF50; margin-bottom: 1rem;">✅ Strengths</h3>
+                        <ul style="color: var(--text-secondary); line-height: 2; padding-left: 1.5rem;">
+                            <li>Regular stand-ups kept everyone aligned</li>
+                            <li>Clear role division prevented duplicate work</li>
+                            <li>Open communication about blockers</li>
+                        </ul>
+                    </div>
+                    <div style="background: rgba(255, 152, 0, 0.1); border: 2px solid rgba(255, 152, 0, 0.5); border-radius: 12px; padding: 2rem;">
+                        <h3 style="color: #FF9800; margin-bottom: 1rem;">📈 Growth Areas</h3>
+                        <ul style="color: var(--text-secondary); line-height: 2; padding-left: 1.5rem;">
+                            <li>Could have documented decisions more thoroughly</li>
+                            <li>Would benefit from code review process</li>
+                            <li>Needed better project management tools initially</li>
+                        </ul>
+                    </div>
+                </div>
+
+                <h2 class="section-title" style="margin-top: 3rem;">Team Member Reflections</h2>
+                
+                <div class="features-grid" style="margin-top: 2rem;">
+                    <div class="feature-card">
+                        <div class="feature-icon">💡</div>
+                        <h3 class="feature-title">User Research Matters</h3>
+                        <p class="feature-description">
+                            "I learned that user research is just as important as technical implementation. 
+                            Our initial dashboard was data-rich but insight-poor until we talked to actual advisors."
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⚖️</div>
+                        <h3 class="feature-title">Real-World Constraints</h3>
+                        <p class="feature-description">
+                            "Working with real-world constraints (privacy, ethics) added complexity but made 
+                            the project more meaningful. We're not just building features; we're solving real problems responsibly."
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3 class="feature-title">Data Quality Critical</h3>
+                        <p class="feature-description">
+                            "I underestimated the importance of data quality. Cleaning and validating data 
+                            took 30% of our time, but it was critical for accurate predictions."
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🚀</div>
+                        <h3 class="feature-title">Full-Stack Growth</h3>
+                        <p class="feature-description">
+                            "I grew my full-stack skills significantly. Starting with just frontend experience, 
+                            I now understand API design and database optimization."
+                        </p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💬</div>
+                        <h3 class="feature-title">Communication Skills</h3>
+                        <p class="feature-description">
+                            "The most valuable skill I developed was translating technical concepts for 
+                            non-technical stakeholders. Our presentation practice helped tremendously."
+                        </p>
+                    </div>
+                </div>
+
+                <h2 class="section-title" style="margin-top: 3rem;">Future Enhancements</h2>
+                
+                <p class="summary-paragraph">
+                    If we had more time, we would:
+                </p>
+                <ul style="color: var(--text-secondary); margin: 1.5rem 0; padding-left: 2rem; line-height: 2;">
+                    <li>Develop mobile-responsive native apps</li>
+                    <li>Integrate machine learning models (currently using rule-based scoring)</li>
+                    <li>Add SMS/email notification system</li>
+                    <li>Build admin analytics for institution-wide trends</li>
+                    <li>Conduct user testing with real students and advisors</li>
+                    <li>Implement multilingual support</li>
+                </ul>
+
+                <div style="background: rgba(167, 139, 250, 0.1); border-left: 4px solid var(--purple-light); padding: 2rem; margin: 3rem 0; border-radius: 8px;">
+                    <h3 style="color: var(--purple-light); font-size: 1.5rem; margin-bottom: 1rem;">Advice for Future Teams</h3>
+                    <ol style="color: var(--text-secondary); margin: 1rem 0; padding-left: 2rem; line-height: 2;">
+                        <li><strong>Start with the problem, not the tech</strong>—understand user needs first</li>
+                        <li><strong>Prototype early</strong>—get feedback on rough drafts before polishing</li>
+                        <li><strong>Document as you go</strong>—future you will thank present you</li>
+                        <li><strong>Test with real users</strong>—what makes sense on paper may not work in practice</li>
+                        <li><strong>Prioritize ethics from day one</strong>—don't retrofit compliance</li>
+                    </ol>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Student Success Platform</h3>
+                    <p>Early Alert and Support System for Horizon State University</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Repository</h3>
+                    <p>Project documentation and resources</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Project</h3>
+                    <p>12-Week Capstone Project</p>
+                    <p>September - November 2024</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Student Retention Analytics Team. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

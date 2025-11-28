@@ -1,0 +1,16 @@
+{
+  "name": "student-retention-presentation",
+  "version": "1.0.0",
+  "description": "Student Success Platform: Early Alert and Support System",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "keywords": [
+    "student-retention",
+    "education",
+    "analytics"
+  ],
+  "author": "",
+  "license": "MIT"
+}
+

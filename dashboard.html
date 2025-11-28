@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard & Data Analysis | Student Success Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">Student Success Platform</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="problem.html" class="nav-link">Problem</a></li>
+                <li><a href="research.html" class="nav-link">Research</a></li>
+                <li><a href="solution.html" class="nav-link">Solution</a></li>
+                <li><a href="charter.html" class="nav-link">Charter</a></li>
+                <li><a href="architecture.html" class="nav-link">Architecture</a></li>
+                <li><a href="dashboard.html" class="nav-link active">Dashboard</a></li>
+                <li><a href="ethics.html" class="nav-link">Ethics</a></li>
+                <li><a href="lessons.html" class="nav-link">Lessons</a></li>
+                <li><a href="screenshots.html" class="nav-link">Screenshots</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1 class="hero-title">Dashboard & Data Analysis</h1>
+            <h2 class="hero-subtitle">Key Insights & Visualizations</h2>
+            <p class="hero-description">How data-driven insights help solve the student retention challenge</p>
+        </div>
+    </section>
+
+    <!-- Dashboard Content -->
+    <section class="summary-section">
+        <div class="container">
+            <div class="summary-content">
+                <div style="text-align: center; margin-bottom: 3rem;">
+                    <a href="screenshots.html" style="display: inline-block; padding: 15px 40px; background: var(--purple-primary); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; transition: background 0.3s ease; margin: 1rem;">
+                        View Full Dashboard Screenshots →
+                    </a>
+                </div>
+
+                <h2 class="section-title">Key Dashboard Visualizations</h2>
+                
+                <div class="feature-card" style="margin: 2rem 0; background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border);">
+                    <h3 class="feature-title" style="color: var(--purple-light);">1. Risk Level Distribution</h3>
+                    <p class="feature-description">
+                        Provides a population breakdown by risk level. Our analysis shows:
+                    </p>
+                    <ul style="color: var(--text-secondary); margin: 1rem 0; padding-left: 2rem; line-height: 2;">
+                        <li>🟢 <strong>Low Risk:</strong> 68% of students</li>
+                        <li>🟡 <strong>Moderate Risk:</strong> 22% of students</li>
+                        <li>🔴 <strong>High Risk:</strong> 10% of students requiring immediate attention</li>
+                    </ul>
+                    <p class="feature-description" style="margin-top: 1rem;">
+                        <strong>Key Insight:</strong> Advisors can focus their limited time on the 10% who need it most, 
+                        rather than spreading thin across their entire caseload.
+                    </p>
+                </div>
+
+                <div class="feature-card" style="margin: 2rem 0; background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border);">
+                    <h3 class="feature-title" style="color: var(--purple-light);">2. Risk Factor Correlation Analysis</h3>
+                    <p class="feature-description">
+                        Identifies which factors most strongly predict student retention:
+                    </p>
+                    <div style="background: var(--bg-secondary); padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                        <table style="width: 100%; color: var(--text-secondary); border-collapse: collapse;">
+                            <tr style="border-bottom: 1px solid var(--purple-border);">
+                                <td style="padding: 0.75rem 0;"><strong>Factor</strong></td>
+                                <td style="text-align: right; padding: 0.75rem 0;"><strong>Correlation</strong></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(167, 139, 250, 0.2);">
+                                <td style="padding: 0.75rem 0;">Attendance Rate</td>
+                                <td style="text-align: right; padding: 0.75rem 0; color: var(--purple-light);"><strong>0.78 ⭐</strong></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(167, 139, 250, 0.2);">
+                                <td style="padding: 0.75rem 0;">Financial Aid Status</td>
+                                <td style="text-align: right; padding: 0.75rem 0; color: var(--purple-light);"><strong>0.71</strong></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(167, 139, 250, 0.2);">
+                                <td style="padding: 0.75rem 0;">GPA Trend</td>
+                                <td style="text-align: right; padding: 0.75rem 0; color: var(--purple-light);"><strong>0.68</strong></td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 0.75rem 0;">Support Services Usage</td>
+                                <td style="text-align: right; padding: 0.75rem 0; color: var(--purple-light);"><strong>0.62</strong></td>
+                            </tr>
+                        </table>
+                    </div>
+                    <p class="feature-description" style="margin-top: 1rem;">
+                        <strong>Key Insight:</strong> Attendance rate (0.78) has the strongest correlation with retention—even more than GPA. 
+                        This means tracking attendance drops enables the earliest possible intervention, giving advisors a 3-4 week head start.
+                    </p>
+                </div>
+
+                <div class="feature-card" style="margin: 2rem 0; background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border);">
+                    <h3 class="feature-title" style="color: var(--purple-light);">3. Alert Trigger Breakdown</h3>
+                    <p class="feature-description">
+                        Shows what's causing alerts to be generated:
+                    </p>
+                    <div class="outcomes-grid" style="margin-top: 1rem;">
+                        <div class="outcome-card">
+                            <div class="outcome-number">42%</div>
+                            <div class="outcome-label">Attendance Drops</div>
+                        </div>
+                        <div class="outcome-card">
+                            <div class="outcome-number">28%</div>
+                            <div class="outcome-label">GPA Decline</div>
+                        </div>
+                        <div class="outcome-card">
+                            <div class="outcome-number">18%</div>
+                            <div class="outcome-label">Financial Holds</div>
+                        </div>
+                        <div class="outcome-card">
+                            <div class="outcome-number">12%</div>
+                            <div class="outcome-label">Engagement Drops</div>
+                        </div>
+                    </div>
+                    <p class="feature-description" style="margin-top: 1rem;">
+                        <strong>Key Insight:</strong> Attendance drops account for 42% of all flags, reinforcing it as our most sensitive 
+                        early warning indicator. Financial holds represent 18%, which often go unnoticed until students stop attending.
+                    </p>
+                </div>
+
+                <div class="feature-card" style="margin: 2rem 0; background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border);">
+                    <h3 class="feature-title" style="color: var(--purple-light);">4. Intervention Success Rates</h3>
+                    <p class="feature-description">
+                        Compares outcomes of different intervention types:
+                    </p>
+                    <div style="background: var(--bg-secondary); padding: 1.5rem; border-radius: 8px; margin: 1rem 0;">
+                        <table style="width: 100%; color: var(--text-secondary); border-collapse: collapse;">
+                            <tr style="border-bottom: 1px solid var(--purple-border);">
+                                <td style="padding: 0.75rem 0;"><strong>Intervention Type</strong></td>
+                                <td style="text-align: right; padding: 0.75rem 0;"><strong>Success Rate</strong></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(167, 139, 250, 0.2);">
+                                <td style="padding: 0.75rem 0;">One-on-One Meeting</td>
+                                <td style="text-align: right; padding: 0.75rem 0; color: #4CAF50;"><strong>78% ✅</strong></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(167, 139, 250, 0.2);">
+                                <td style="padding: 0.75rem 0;">Peer Tutoring Referral</td>
+                                <td style="text-align: right; padding: 0.75rem 0; color: #4CAF50;"><strong>72% ✅</strong></td>
+                            </tr>
+                            <tr style="border-bottom: 1px solid rgba(167, 139, 250, 0.2);">
+                                <td style="padding: 0.75rem 0;">Email Outreach</td>
+                                <td style="text-align: right; padding: 0.75rem 0;">54%</td>
+                            </tr>
+                            <tr>
+                                <td style="padding: 0.75rem 0;">No Intervention (baseline)</td>
+                                <td style="text-align: right; padding: 0.75rem 0;">31%</td>
+                            </tr>
+                        </table>
+                    </div>
+                    <p class="feature-description" style="margin-top: 1rem;">
+                        <strong>Key Insight:</strong> One-on-one advisor meetings show a 78% success rate. Personal touch matters. 
+                        Peer tutoring is nearly as effective (72%), suggesting we can scale support through peer programs.
+                    </p>
+                </div>
+
+                <h2 class="section-title" style="margin-top: 3rem;">Synthesized Insights: The Big Picture</h2>
+                
+                <div class="features-grid" style="margin-top: 2rem;">
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h3 class="feature-title">Holistic Data Works</h3>
+                        <p class="feature-description">Multi-factor approach predicts attrition 23% more accurately than GPA-only models</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">⏰</div>
+                        <h3 class="feature-title">Timing is Everything</h3>
+                        <p class="feature-description">73% recovery rates within 2 weeks vs. 34% after 4+ weeks</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💰</div>
+                        <h3 class="feature-title">Financial Issues Hidden</h3>
+                        <p class="feature-description">18% of high-risk students have financial holds that academic systems miss</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">👥</div>
+                        <h3 class="feature-title">Human-in-the-Loop Works</h3>
+                        <p class="feature-description">Advisor-led interventions (78%) outperform automated emails (54%)</p>
+                    </div>
+                </div>
+
+                <div style="background: rgba(167, 139, 250, 0.1); border-left: 4px solid var(--purple-light); padding: 2rem; margin: 3rem 0; border-radius: 8px;">
+                    <h3 style="color: var(--purple-light); font-size: 1.5rem; margin-bottom: 1rem;">The Week 6 Cliff</h3>
+                    <p style="color: var(--text-secondary); line-height: 1.8;">
+                        One of our most striking discoveries: engagement scores drop 45% between weeks 5-7—right at midterm season. 
+                        Students who don't recover by Week 8 have a 65% higher attrition risk. This pattern was completely invisible 
+                        when data was siloed. <strong>Recommendation:</strong> Implement proactive "Midterm Wellness Check-Ins" in Week 5 
+                        to prevent the cliff.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Student Success Platform</h3>
+                    <p>Early Alert and Support System for Horizon State University</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Repository</h3>
+                    <p>Project documentation and resources</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Project</h3>
+                    <p>12-Week Capstone Project</p>
+                    <p>September - November 2024</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Student Retention Analytics Team. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+

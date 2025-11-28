@@ -1,0 +1,389 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proposed Solution | Student Success Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .two-portal-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(400px, 1fr));
+            gap: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .portal-card {
+            background: var(--bg-card);
+            border: 2px solid var(--purple-border);
+            border-radius: 12px;
+            padding: 2rem;
+            transition: transform 0.3s ease, border-color 0.3s ease;
+        }
+        
+        .portal-card:hover {
+            transform: translateY(-5px);
+            border-color: var(--purple-light);
+        }
+        
+        .portal-header {
+            display: flex;
+            align-items: center;
+            gap: 1rem;
+            margin-bottom: 1.5rem;
+        }
+        
+        .portal-icon {
+            font-size: 3rem;
+        }
+        
+        .portal-title {
+            color: var(--purple-light);
+            font-size: 1.75rem;
+            font-weight: 700;
+        }
+        
+        .feature-list {
+            list-style: none;
+            padding: 0;
+            margin: 1rem 0;
+        }
+        
+        .feature-list li {
+            color: var(--text-secondary);
+            padding: 0.75rem 0;
+            padding-left: 2rem;
+            position: relative;
+            border-bottom: 1px solid rgba(167, 139, 250, 0.2);
+        }
+        
+        .feature-list li:last-child {
+            border-bottom: none;
+        }
+        
+        .feature-list li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--purple-light);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .screenshot-preview {
+            margin-top: 1.5rem;
+            border-radius: 8px;
+            overflow: hidden;
+            border: 2px solid var(--purple-border);
+        }
+        
+        .screenshot-preview img {
+            width: 100%;
+            height: auto;
+            display: block;
+        }
+        
+        .tech-stack {
+            background: rgba(167, 139, 250, 0.1);
+            border: 2px solid var(--purple-border);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 2rem 0;
+        }
+        
+        .tech-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1.5rem;
+            margin-top: 1.5rem;
+        }
+        
+        .tech-item {
+            text-align: center;
+            padding: 1rem;
+            background: var(--bg-primary);
+            border-radius: 8px;
+        }
+        
+        .tech-item h4 {
+            color: var(--purple-light);
+            margin-bottom: 0.5rem;
+        }
+        
+        .tech-item p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">Student Success Platform</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="problem.html" class="nav-link">Problem</a></li>
+                <li><a href="research.html" class="nav-link">Research</a></li>
+                <li><a href="solution.html" class="nav-link active">Solution</a></li>
+                <li><a href="charter.html" class="nav-link">Charter</a></li>
+                <li><a href="architecture.html" class="nav-link">Architecture</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="ethics.html" class="nav-link">Ethics</a></li>
+                <li><a href="lessons.html" class="nav-link">Lessons</a></li>
+                <li><a href="screenshots.html" class="nav-link">Screenshots</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1 class="hero-title">Proposed Solution</h1>
+            <h2 class="hero-subtitle">A Two-Portal Web Platform</h2>
+            <p class="hero-description">Shifting from reactive measures to proactive intervention through unified data and real-time insights</p>
+        </div>
+    </section>
+
+    <!-- Solution Overview -->
+    <section class="summary-section">
+        <div class="container">
+            <h2 class="section-title">System Overview</h2>
+            
+            <div class="summary-content">
+                <p class="summary-paragraph">
+                    Our solution is an innovative web platform designed to shift from reactive measures to proactive intervention. 
+                    It features two interconnected portals that work together to provide comprehensive student support.
+                </p>
+                <p class="summary-paragraph">
+                    The platform is built as a modular web system featuring distinct portals for students and academic advisors. 
+                    This design enables real-time monitoring of student academic progress and provides targeted support interventions 
+                    when needed.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Two Portal System -->
+    <section class="team-section">
+        <div class="container">
+            <h2 class="section-title">Two-Portal System</h2>
+            
+            <div class="two-portal-grid">
+                <!-- Student Portal -->
+                <div class="portal-card">
+                    <div class="portal-header">
+                        <div class="portal-icon">👨‍🎓</div>
+                        <h3 class="portal-title">Student Portal</h3>
+                    </div>
+                    
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.8;">
+                        Students have access to their personal dashboard to track academic progress, view alerts, and request help.
+                    </p>
+                    
+                    <ul class="feature-list">
+                        <li>Academic Progress Tracking - View current GPA and credits</li>
+                        <li>Alert Visibility - See risk alerts and notifications</li>
+                        <li>Course Enrollments - View enrolled courses by term</li>
+                        <li>Financial Information - Check fee balance and aid status</li>
+                        <li>Student Help Form - Direct, confidential support requests</li>
+                        <li>My Advisor Section - View advisor information and contact</li>
+                        <li>Profile Management - Update personal information</li>
+                    </ul>
+                    
+                    <div class="screenshot-preview">
+                        <a href="screenshots.html#student-overview">
+                            <img src="assets/images/screenshots/Student_Dashboard.png" alt="Student Portal Overview" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22250%22%3E%3Crect fill=%22%231E293B%22 width=%22400%22 height=%22250%22/%3E%3Ctext fill=%22%239CA3AF%22 font-family=%22Arial%22 font-size=%2216%22 x=%22150%22 y=%22125%22%3EStudent Portal Preview%3C/text%3E%3C/svg%3E'">
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Advisor Portal -->
+                <div class="portal-card">
+                    <div class="portal-header">
+                        <div class="portal-icon">👩‍🏫</div>
+                        <h3 class="portal-title">Advisor Portal</h3>
+                    </div>
+                    
+                    <p style="color: var(--text-secondary); margin-bottom: 1.5rem; line-height: 1.8;">
+                        Advisors have a comprehensive dashboard to manage their caseload, respond to alerts, and track student progress.
+                    </p>
+                    
+                    <ul class="feature-list">
+                        <li>Caseload Management - View and manage assigned students</li>
+                        <li>Real-Time Alerts - Receive notifications for at-risk students</li>
+                        <li>Student Status Overview - Filter and search student records</li>
+                        <li>Course Management - Manage course information</li>
+                        <li>Help Request Management - Review and respond to student requests</li>
+                        <li>Analytics Dashboard - Visual insights into student retention</li>
+                        <li>Intervention Tools - Log and track interventions</li>
+                    </ul>
+                    
+                    <div class="screenshot-preview">
+                        <a href="screenshots.html#advisor-overview">
+                            <img src="assets/images/screenshots/Advisor_Dashboard.png" alt="Advisor Portal Overview" onerror="this.src='data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 width=%22400%22 height=%22250%22%3E%3Crect fill=%22%231E293B%22 width=%22400%22 height=%22250%22/%3E%3Ctext fill=%22%239CA3AF%22 font-family=%22Arial%22 font-size=%2216%22 x=%22150%22 y=%22125%22%3EAdvisor Portal Preview%3C/text%3E%3C/svg%3E'">
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Key Platform Features -->
+    <section class="features-section">
+        <div class="container">
+            <h2 class="section-title">Key Platform Features</h2>
+            
+            <div class="features-grid">
+                <div class="feature-card">
+                    <div class="feature-icon">⚡</div>
+                    <h3 class="feature-title">Rule-Based Alert System</h3>
+                    <p class="feature-description">Automated triggers for grade drops, missing assignments, or low attendance</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">💰</div>
+                    <h3 class="feature-title">Academic & Fee Tracking</h3>
+                    <p class="feature-description">Display current GPA, course progress, and outstanding financial obligations</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📝</div>
+                    <h3 class="feature-title">Student Help Form</h3>
+                    <p class="feature-description">Direct, confidential channel for students to request support from advisors</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📧</div>
+                    <h3 class="feature-title">Notification System</h3>
+                    <p class="feature-description">Immediate email notifications for both students and advisors</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">📊</div>
+                    <h3 class="feature-title">Dashboard Analytics</h3>
+                    <p class="feature-description">High-level views of caseload health and alert trends</p>
+                </div>
+                <div class="feature-card">
+                    <div class="feature-icon">🔍</div>
+                    <h3 class="feature-title">Advanced Filtering</h3>
+                    <p class="feature-description">Search and filter students by name, ID, risk level, and major</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section class="summary-section">
+        <div class="container">
+            <div class="tech-stack">
+                <h2 class="section-title" style="margin-bottom: 1rem;">Technology Stack</h2>
+                <p style="color: var(--text-secondary); text-align: center; margin-bottom: 1.5rem;">
+                    Our platform is built using modern, scalable technologies
+                </p>
+                
+                <div class="tech-grid">
+                    <div class="tech-item">
+                        <h4>Backend</h4>
+                        <p>Node.js / Express</p>
+                        <p style="font-size: 0.85rem; color: var(--text-tertiary); margin-top: 0.5rem;">REST API, data validation, risk classification</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Data Storage</h4>
+                        <p>CSV Files + MongoDB</p>
+                        <p style="font-size: 0.85rem; color: var(--text-tertiary); margin-top: 0.5rem;">CSV for core data, MongoDB for auth</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Frontend</h4>
+                        <p>HTML / CSS / JavaScript</p>
+                        <p style="font-size: 0.85rem; color: var(--text-tertiary); margin-top: 0.5rem;">Student Portal & Advisor Dashboard</p>
+                    </div>
+                    <div class="tech-item">
+                        <h4>Hosting</h4>
+                        <p>Vercel</p>
+                        <p style="font-size: 0.85rem; color: var(--text-tertiary); margin-top: 0.5rem;">Frontend hosting & Node.js runtime</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- System Components -->
+    <section class="team-section">
+        <div class="container">
+            <h2 class="section-title">System Components</h2>
+            
+            <div class="summary-content">
+                <ul style="color: var(--text-secondary); line-height: 2.5; font-size: 1.1rem; list-style: none; padding: 0;">
+                    <li style="padding-left: 2rem; position: relative;">
+                        <span style="position: absolute; left: 0; color: var(--purple-light); font-weight: bold;">✓</span>
+                        Student Portal (Academic Progress, Alert Visibility)
+                    </li>
+                    <li style="padding-left: 2rem; position: relative;">
+                        <span style="position: absolute; left: 0; color: var(--purple-light); font-weight: bold;">✓</span>
+                        Advisor Portal (Caseload Management, Intervention Tools)
+                    </li>
+                    <li style="padding-left: 2rem; position: relative;">
+                        <span style="position: absolute; left: 0; color: var(--purple-light); font-weight: bold;">✓</span>
+                        Automated Alerts and Notifications
+                    </li>
+                    <li style="padding-left: 2rem; position: relative;">
+                        <span style="position: absolute; left: 0; color: var(--purple-light); font-weight: bold;">✓</span>
+                        Real-time Dashboard Analytics
+                    </li>
+                    <li style="padding-left: 2rem; position: relative;">
+                        <span style="position: absolute; left: 0; color: var(--purple-light); font-weight: bold;">✓</span>
+                        Comprehensive Data Management Module
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="summary-section">
+        <div class="container">
+            <div style="text-align: center; background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border); border-radius: 12px; padding: 3rem;">
+                <h2 style="color: var(--purple-light); margin-bottom: 1rem;">See the Platform in Action</h2>
+                <p style="color: var(--text-secondary); margin-bottom: 2rem; font-size: 1.1rem;">
+                    Explore detailed screenshots of both portals and see how the system works
+                </p>
+                <a href="screenshots.html" class="button" style="display: inline-block; padding: 15px 40px; background: var(--purple-primary); color: white; text-decoration: none; border-radius: 8px; font-weight: 600; transition: background 0.3s ease;">
+                    View Screenshots →
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Student Success Platform</h3>
+                    <p>Early Alert and Support System for Horizon State University</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Repository</h3>
+                    <p>Project documentation and resources</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Project</h3>
+                    <p>Proactive Student Support System</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Student Retention Analytics Team. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

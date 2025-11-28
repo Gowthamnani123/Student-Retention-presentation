@@ -1,0 +1,623 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Architecture & Data Design | Student Success Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .diagram-container {
+            background: var(--bg-card);
+            border: 2px solid var(--purple-border);
+            border-radius: 12px;
+            padding: 2rem;
+            margin: 2rem 0;
+            overflow-x: auto;
+        }
+        
+        .diagram-code {
+            background: var(--bg-primary);
+            border: 1px solid var(--purple-border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            font-family: 'Courier New', monospace;
+            font-size: 0.85rem;
+            line-height: 1.6;
+            color: var(--text-secondary);
+            white-space: pre;
+            overflow-x: auto;
+        }
+        
+        .architecture-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .architecture-box {
+            background: rgba(167, 139, 250, 0.1);
+            border: 2px solid var(--purple-border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .architecture-box h4 {
+            color: var(--purple-light);
+            font-size: 1.1rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .architecture-box p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+        
+        .table-container {
+            overflow-x: auto;
+            margin: 1.5rem 0;
+        }
+        
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            background: var(--bg-card);
+            border-radius: 8px;
+            overflow: hidden;
+        }
+        
+        th {
+            background: rgba(108, 92, 231, 0.3);
+            color: var(--purple-light);
+            padding: 1rem;
+            text-align: left;
+            font-weight: 600;
+        }
+        
+        td {
+            padding: 0.75rem 1rem;
+            border-top: 1px solid rgba(167, 139, 250, 0.2);
+            color: var(--text-secondary);
+        }
+        
+        tr:hover {
+            background: rgba(167, 139, 250, 0.05);
+        }
+        
+        .key-points {
+            background: rgba(167, 139, 250, 0.1);
+            border-left: 4px solid var(--purple-light);
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            border-radius: 5px;
+        }
+        
+        .key-points ul {
+            list-style: none;
+            padding: 0;
+            margin: 0;
+        }
+        
+        .key-points li {
+            padding: 0.5rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+            color: var(--text-secondary);
+        }
+        
+        .key-points li::before {
+            content: '•';
+            position: absolute;
+            left: 0;
+            color: var(--purple-light);
+            font-weight: bold;
+            font-size: 1.2rem;
+        }
+        
+        .tech-stack-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin: 2rem 0;
+        }
+        
+        .tech-item {
+            background: var(--bg-card);
+            border: 2px solid var(--purple-border);
+            border-radius: 8px;
+            padding: 1.5rem;
+            text-align: center;
+        }
+        
+        .tech-item h4 {
+            color: var(--purple-light);
+            margin-bottom: 0.5rem;
+        }
+        
+        .tech-item p {
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">Student Success Platform</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="problem.html" class="nav-link">Problem</a></li>
+                <li><a href="research.html" class="nav-link">Research</a></li>
+                <li><a href="solution.html" class="nav-link">Solution</a></li>
+                <li><a href="charter.html" class="nav-link">Charter</a></li>
+                <li><a href="architecture.html" class="nav-link active">Architecture</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="ethics.html" class="nav-link">Ethics</a></li>
+                <li><a href="lessons.html" class="nav-link">Lessons</a></li>
+                <li><a href="screenshots.html" class="nav-link">Screenshots</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1 class="hero-title">Architecture & Data Design</h1>
+            <h2 class="hero-subtitle">System Architecture and Database Design</h2>
+            <p class="hero-description">Understanding the technical foundation of our Student Success Platform</p>
+        </div>
+    </section>
+
+    <!-- Enterprise Architecture Diagram -->
+    <section class="summary-section">
+        <div class="container">
+            <h2 class="section-title">Enterprise Architecture Diagram</h2>
+            
+            <div class="summary-content">
+                <p class="summary-paragraph">
+                    Our platform follows a four-layer enterprise architecture that connects university advising workflows 
+                    to the underlying technical components. The system is designed to help advisors quickly identify risk, 
+                    prioritize outreach, and guide students toward resources.
+                </p>
+            </div>
+
+            <div class="architecture-grid" style="margin-top: 2rem;">
+                <div class="architecture-box">
+                    <h4>1. Business Layer</h4>
+                    <p>Horizon State University's advising processes, including early intervention, academic progress monitoring, and student support workflows</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>2. Data Layer</h4>
+                    <p>Eight structured CSV files: students, advisors, academic records, enrollments, financial data, housing, terms, and courses</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>3. Application Layer</h4>
+                    <p>Node.js/Express backend that loads CSV data, performs virtual joins, computes risk classifications, and delivers data via REST APIs</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>4. Technology Layer</h4>
+                    <p>Vercel for frontend hosting, Node.js runtime, Google Forms integration, and email notification services</p>
+                </div>
+            </div>
+
+            <div class="diagram-container" style="margin-top: 2rem;">
+                <h3 style="color: var(--purple-light); margin-bottom: 1.5rem; font-size: 1.3rem;">System Architecture Diagram</h3>
+                <div style="text-align: center; margin: 2rem 0;">
+                    <img src="assets/images/System%20Architecture.png" alt="System Architecture Diagram showing Data Input Layer, Backend/Application Layer, Data Layer, Frontend/Presentation Layer, and External Services" style="max-width: 100%; height: auto; border: 2px solid var(--purple-border); border-radius: 12px; box-shadow: 0 4px 20px rgba(108, 92, 231, 0.3);">
+                </div>
+                <p style="text-align: center; color: var(--text-secondary); font-style: italic; margin-top: 1rem;">
+                    Figure 1: System architecture showing the flow of data from CSV files through the Node.js/Express backend to the Student Portal and Advisor Dashboard, with external services integration.
+                </p>
+            </div>
+
+            <div class="key-points">
+                <h3 style="color: var(--purple-light); margin-bottom: 1rem;">Key Architecture Points:</h3>
+                <ul>
+                    <li><strong>Four-layer architecture</strong> connects business processes to technical components</li>
+                    <li><strong>CSV-based data storage</strong> for prototype, easily migratable to database in production</li>
+                    <li><strong>Virtual joins</strong> performed in-memory to build unified student profiles</li>
+                    <li><strong>RESTful API</strong> provides JSON responses with consolidated CSV data</li>
+                    <li><strong>Lightweight infrastructure</strong> suitable for prototype, scalable to production environment</li>
+                    <li><strong>Rule-based risk classification</strong> using transparent GPA thresholds (GPA &lt; 3.1)</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technology Stack -->
+    <section class="team-section">
+        <div class="container">
+            <h2 class="section-title">Technology Stack</h2>
+            
+            <div class="tech-stack-grid">
+                <div class="tech-item">
+                    <h4>🎨 Frontend</h4>
+                    <p><strong>HTML / CSS / JavaScript</strong></p>
+                    <p style="font-size: 0.85rem; color: var(--text-tertiary); margin-top: 0.5rem;">Student Portal and Advisor Dashboard with Chart.js</p>
+                </div>
+                <div class="tech-item">
+                    <h4>⚙️ Backend</h4>
+                    <p><strong>Node.js / Express</strong></p>
+                    <p style="font-size: 0.85rem; color: var(--text-tertiary); margin-top: 0.5rem;">RESTful API, data validation, and risk classification</p>
+                </div>
+                <div class="tech-item">
+                    <h4>💾 Data Storage</h4>
+                    <p><strong>CSV Files + MongoDB</strong></p>
+                    <p style="font-size: 0.85rem; color: var(--text-tertiary); margin-top: 0.5rem;">CSV files for core data; MongoDB for authentication and sessions</p>
+                </div>
+                <div class="tech-item">
+                    <h4>☁️ Hosting</h4>
+                    <p><strong>Vercel</strong></p>
+                    <p style="font-size: 0.85rem; color: var(--text-tertiary); margin-top: 0.5rem;">Frontend hosting and Node.js runtime</p>
+                </div>
+                <div class="tech-item">
+                    <h4>📧 External Services</h4>
+                    <p><strong>Google Forms + Email</strong></p>
+                    <p style="font-size: 0.85rem; color: var(--text-tertiary); margin-top: 0.5rem;">Help request workflow with automated advisor notifications</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ER Diagram -->
+    <section class="summary-section">
+        <div class="container">
+            <h2 class="section-title">Entity-Relationship (ER) Diagram</h2>
+            
+            <div class="summary-content">
+                <p class="summary-paragraph">
+                    Our database schema is built around a central Student entity that ties together academic, financial, housing, 
+                    advising, and enrollment information. The ER diagram shows 8 core entities with normalized relationships, 
+                    ensuring data integrity and enabling complex queries across all student-related data.
+                </p>
+            </div>
+
+            <div class="diagram-container">
+                <h3 style="color: var(--purple-light); margin-bottom: 1.5rem; font-size: 1.3rem;">Entity-Relationship Diagram</h3>
+                <div style="text-align: center; margin: 2rem 0;">
+                    <img src="assets/images/ERD.png" alt="Entity-Relationship Diagram showing 8 core entities: ADVISORS, STUDENTS, HOUSING, FINANCIAL_DATA, ACADEMIC_RECORDS, COURSES, TERMS, and ENROLLMENTS with their relationships" style="max-width: 100%; height: auto; border: 2px solid var(--purple-border); border-radius: 12px; box-shadow: 0 4px 20px rgba(108, 92, 231, 0.3);">
+                </div>
+                <p style="text-align: center; color: var(--text-secondary); font-style: italic; margin-top: 1rem;">
+                    Figure 2: Entity-relationship diagram for the Student Success Platform showing all 8 entities with primary keys (PK), foreign keys (FK), and relationships using crow's foot notation.
+                </p>
+                
+                <h3 style="color: var(--purple-light); margin-bottom: 1.5rem; font-size: 1.3rem; margin-top: 2rem;">Entity Overview</h3>
+                <div class="summary-content" style="margin-top: 1.5rem;">
+                    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); gap: 1.5rem; margin-bottom: 2rem;">
+                        <div style="background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border); border-radius: 8px; padding: 1.5rem;">
+                            <h4 style="color: var(--purple-light); margin-bottom: 0.75rem;">1. ADVISORS</h4>
+                            <ul style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; padding-left: 1.5rem;">
+                                <li><strong>PK:</strong> advisor_id (string)</li>
+                                <li>first_name, last_name</li>
+                                <li>email, phone</li>
+                                <li>department</li>
+                                <li><strong>Relationship:</strong> Advises many STUDENTS</li>
+                            </ul>
+                        </div>
+                        
+                        <div style="background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border); border-radius: 8px; padding: 1.5rem;">
+                            <h4 style="color: var(--purple-light); margin-bottom: 0.75rem;">2. STUDENTS</h4>
+                            <ul style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; padding-left: 1.5rem;">
+                                <li><strong>PK:</strong> student_id (string)</li>
+                                <li>first_name, last_name, email</li>
+                                <li>major, start_year</li>
+                                <li>advisor_id (FK)</li>
+                                <li>enrollment_status</li>
+                                <li>dropout_status_2024</li>
+                            </ul>
+                        </div>
+                        
+                        <div style="background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border); border-radius: 8px; padding: 1.5rem;">
+                            <h4 style="color: var(--purple-light); margin-bottom: 0.75rem;">3. HOUSING</h4>
+                            <ul style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; padding-left: 1.5rem;">
+                                <li><strong>PK:</strong> housing_id (string)</li>
+                                <li><strong>FK:</strong> student_id</li>
+                                <li>housing_status (On/Off-campus)</li>
+                                <li>building, room</li>
+                                <li>move_in_date, move_out_date</li>
+                            </ul>
+                        </div>
+                        
+                        <div style="background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border); border-radius: 8px; padding: 1.5rem;">
+                            <h4 style="color: var(--purple-light); margin-bottom: 0.75rem;">4. FINANCIAL_DATA</h4>
+                            <ul style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; padding-left: 1.5rem;">
+                                <li><strong>PK:</strong> finance_id (string)</li>
+                                <li><strong>FK:</strong> student_id</li>
+                                <li>fee_balance (float)</li>
+                                <li>financial_aid_status</li>
+                                <li>last_payment_date</li>
+                                <li>days_overdue (int)</li>
+                            </ul>
+                        </div>
+                        
+                        <div style="background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border); border-radius: 8px; padding: 1.5rem;">
+                            <h4 style="color: var(--purple-light); margin-bottom: 0.75rem;">5. ACADEMIC_RECORDS</h4>
+                            <ul style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; padding-left: 1.5rem;">
+                                <li><strong>PK:</strong> record_id (string)</li>
+                                <li><strong>FK:</strong> student_id, term_id, course_id</li>
+                                <li>gpa, term_gpa, cumulative_gpa</li>
+                                <li>credits_attempted, credits_earned</li>
+                                <li>attendance_absences</li>
+                            </ul>
+                        </div>
+                        
+                        <div style="background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border); border-radius: 8px; padding: 1.5rem;">
+                            <h4 style="color: var(--purple-light); margin-bottom: 0.75rem;">6. COURSES</h4>
+                            <ul style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; padding-left: 1.5rem;">
+                                <li><strong>PK:</strong> course_id (string)</li>
+                                <li>course_code, course_name</li>
+                                <li>credits (int)</li>
+                                <li>department</li>
+                            </ul>
+                        </div>
+                        
+                        <div style="background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border); border-radius: 8px; padding: 1.5rem;">
+                            <h4 style="color: var(--purple-light); margin-bottom: 0.75rem;">7. TERMS</h4>
+                            <ul style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; padding-left: 1.5rem;">
+                                <li><strong>PK:</strong> term_id (string)</li>
+                                <li>term_name</li>
+                                <li>start_date, end_date</li>
+                            </ul>
+                        </div>
+                        
+                        <div style="background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border); border-radius: 8px; padding: 1.5rem;">
+                            <h4 style="color: var(--purple-light); margin-bottom: 0.75rem;">8. ENROLLMENTS</h4>
+                            <ul style="color: var(--text-secondary); font-size: 0.9rem; line-height: 1.8; padding-left: 1.5rem;">
+                                <li><strong>PK:</strong> enrollment_id (string)</li>
+                                <li><strong>FK:</strong> student_id, course_id, term_id</li>
+                                <li>absences (int)</li>
+                                <li>status (Enrolled/Dropped/Withdrawn/Failed)</li>
+                                <li>grade (float, optional)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h3 style="color: var(--purple-light); margin: 2rem 0 1rem 0; font-size: 1.3rem;">Entity Relationships</h3>
+            
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Parent Entity</th>
+                            <th>Relationship Type</th>
+                            <th>Child Entity</th>
+                            <th>Description</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>ADVISORS</td>
+                            <td>One-to-Many</td>
+                            <td>STUDENTS</td>
+                            <td>Each advisor advises many students</td>
+                        </tr>
+                        <tr>
+                            <td>STUDENTS</td>
+                            <td>One-to-One</td>
+                            <td>HOUSING</td>
+                            <td>Each student has one housing record</td>
+                        </tr>
+                        <tr>
+                            <td>STUDENTS</td>
+                            <td>One-to-One</td>
+                            <td>FINANCIAL_DATA</td>
+                            <td>Each student has one financial data record</td>
+                        </tr>
+                        <tr>
+                            <td>STUDENTS</td>
+                            <td>One-to-Many</td>
+                            <td>ACADEMIC_RECORDS</td>
+                            <td>Each student has multiple academic records across terms</td>
+                        </tr>
+                        <tr>
+                            <td>STUDENTS</td>
+                            <td>One-to-Many</td>
+                            <td>ENROLLMENTS</td>
+                            <td>Each student has multiple course enrollments</td>
+                        </tr>
+                        <tr>
+                            <td>ACADEMIC_RECORDS</td>
+                            <td>Many-to-One</td>
+                            <td>TERMS</td>
+                            <td>Many academic records belong to one term</td>
+                        </tr>
+                        <tr>
+                            <td>ACADEMIC_RECORDS</td>
+                            <td>Many-to-One</td>
+                            <td>COURSES</td>
+                            <td>Many academic records belong to one course</td>
+                        </tr>
+                        <tr>
+                            <td>ENROLLMENTS</td>
+                            <td>Many-to-One</td>
+                            <td>COURSES</td>
+                            <td>Many enrollments are for one course</td>
+                        </tr>
+                        <tr>
+                            <td>ENROLLMENTS</td>
+                            <td>Many-to-One</td>
+                            <td>TERMS</td>
+                            <td>Many enrollments occur in one term</td>
+                        </tr>
+                    </tbody>
+                </table>
+            </div>
+            
+            <div class="key-points" style="margin-top: 2rem;">
+                <h3 style="color: var(--purple-light); margin-bottom: 1rem;">Data Design Principles:</h3>
+                <ul>
+                    <li><strong>Central Student Entity:</strong> All data is linked through student_id, ensuring unified student profiles</li>
+                    <li><strong>Normalized Schema:</strong> Data stored in 8 separate CSV files with proper foreign key relationships</li>
+                    <li><strong>Virtual Joins:</strong> Backend performs in-memory joins to build complete student objects</li>
+                    <li><strong>Data Validation:</strong> Checks for missing keys, malformed dates, and non-numeric values during ingestion</li>
+                    <li><strong>Synthetic Data:</strong> Realistic ranges (GPA 0.0-4.0, typical credit loads) used for prototype demonstration</li>
+                </ul>
+            </div>
+
+            <div class="key-points">
+                <h3 style="color: var(--purple-light); margin-bottom: 1rem;">Key Design Decisions:</h3>
+                <ul>
+                    <li><strong>NoSQL Document Approach:</strong> Used MongoDB's flexible schema to accommodate varied data types</li>
+                    <li><strong>Privacy & Security:</strong> Support Services notes are anonymized, financial data encrypted at rest</li>
+                    <li><strong>Predictive Analytics Integration:</strong> Risk scores calculated nightly by analytics engine</li>
+                    <li><strong>Alert Management:</strong> Alerts auto-generated when thresholds crossed, with status tracking</li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <!-- Data Flow Diagram -->
+    <section class="team-section">
+        <div class="container">
+            <h2 class="section-title">Data Flow Diagram</h2>
+            
+            <div class="summary-content">
+                <p class="summary-paragraph">
+                    The data flow diagram illustrates how information moves through our system from initial collection 
+                    to final visualization. Understanding this flow is crucial for ensuring data integrity and system efficiency.
+                </p>
+            </div>
+
+            <div class="architecture-grid">
+                <div class="architecture-box">
+                    <h4>📥 Step 1: Data Ingestion</h4>
+                    <p>External systems (Academic, Financial, Housing, Support Services) feed data through nightly ETL processes</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>💾 Step 2: Data Storage</h4>
+                    <p>Validated and transformed data stored in MongoDB collections (Students, Academic, Financial, etc.)</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>⚙️ Step 3: Analytics Processing</h4>
+                    <p>Predictive analytics engine calculates multi-factor risk scores and updates database</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>🔔 Step 4: Alert Generation</h4>
+                    <p>Alert service creates alert records, assigns severity levels, and notifies advisors</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>👥 Step 5: User Interaction</h4>
+                    <p>Advisors and students interact with the system through their respective portals</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>📊 Step 6: Visualization</h4>
+                    <p>Frontend renders dashboards, charts, and enables intervention logging</p>
+                </div>
+            </div>
+
+            <div class="key-points" style="margin-top: 2rem;">
+                <h3 style="color: var(--purple-light); margin-bottom: 1rem;">Data Flow Schedule:</h3>
+                <ul>
+                    <li><strong>Real-Time Flows:</strong> User authentication, dashboard loads, intervention logging</li>
+                    <li><strong>Data Ingestion:</strong> Nightly at 2:00 AM</li>
+                    <li><strong>Risk Score Calculation:</strong> Nightly at 3:00 AM</li>
+                    <li><strong>Alert Generation:</strong> Nightly at 3:30 AM</li>
+                    <li><strong>Advisor Email Digest:</strong> Daily at 7:00 AM</li>
+                </ul>
+            </div>
+
+            <h3 style="color: var(--purple-light); margin: 2rem 0 1rem 0; font-size: 1.3rem;">Risk Score Calculation</h3>
+            <div class="summary-content">
+                <p class="summary-paragraph">
+                    Our predictive analytics engine uses a weighted multi-factor approach to calculate risk scores:
+                </p>
+                <div class="architecture-grid">
+                    <div class="architecture-box">
+                        <h4>GPA Decline</h4>
+                        <p>Weight: 0.25 (25%)</p>
+                    </div>
+                    <div class="architecture-box">
+                        <h4>Attendance Rate</h4>
+                        <p>Weight: 0.30 (30%)</p>
+                    </div>
+                    <div class="architecture-box">
+                        <h4>Financial Status</h4>
+                        <p>Weight: 0.20 (20%)</p>
+                    </div>
+                    <div class="architecture-box">
+                        <h4>Support Engagement</h4>
+                        <p>Weight: 0.15 (15%)</p>
+                    </div>
+                    <div class="architecture-box">
+                        <h4>Housing Stability</h4>
+                        <p>Weight: 0.10 (10%)</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- System Components -->
+    <section class="summary-section">
+        <div class="container">
+            <h2 class="section-title">System Components</h2>
+            
+            <div class="architecture-grid">
+                <div class="architecture-box">
+                    <h4>🔐 Authentication Service</h4>
+                    <p>JWT token management and role-based access control (RBAC)</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>📊 Analytics Engine</h4>
+                    <p>Risk calculation, predictions, and pattern detection algorithms</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>🔔 Alert Service</h4>
+                    <p>Threshold monitoring, notification generation, and alert management</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>🔄 ETL Process</h4>
+                    <p>Extract, Transform, Load processes for data integration</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>💾 Data Validation</h4>
+                    <p>Data quality checks, format standardization, and deduplication</p>
+                </div>
+                <div class="architecture-box">
+                    <h4>📧 Notification System</h4>
+                    <p>Email notifications for advisors and students</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Student Success Platform</h3>
+                    <p>Early Alert and Support System for Horizon State University</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Repository</h3>
+                    <p>Project documentation and resources</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Project</h3>
+                    <p>Proactive Student Support System</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Student Retention Analytics Team. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+

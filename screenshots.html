@@ -1,0 +1,377 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Platform Screenshots | Student Success Platform</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        .screenshot-gallery {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+        
+        .screenshot-item {
+            background: var(--bg-card);
+            border: 2px solid var(--purple-border);
+            border-radius: 12px;
+            overflow: hidden;
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .screenshot-item:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 30px rgba(108, 92, 231, 0.3);
+        }
+        
+        .screenshot-image {
+            width: 100%;
+            height: auto;
+            display: block;
+            border-bottom: 2px solid var(--purple-border);
+        }
+        
+        .screenshot-caption {
+            padding: 1.5rem;
+        }
+        
+        .screenshot-caption h3 {
+            color: var(--purple-light);
+            font-size: 1.25rem;
+            margin-bottom: 0.5rem;
+        }
+        
+        .screenshot-caption p {
+            color: var(--text-secondary);
+            font-size: 0.95rem;
+            line-height: 1.6;
+        }
+        
+        .feature-highlight {
+            background: rgba(167, 139, 250, 0.1);
+            border-left: 4px solid var(--purple-light);
+            padding: 1rem;
+            margin-top: 1rem;
+            border-radius: 5px;
+        }
+        
+        .feature-highlight ul {
+            list-style: none;
+            padding: 0;
+            margin: 0.5rem 0 0 0;
+        }
+        
+        .feature-highlight li {
+            color: var(--text-secondary);
+            padding: 0.25rem 0;
+            padding-left: 1.5rem;
+            position: relative;
+        }
+        
+        .feature-highlight li::before {
+            content: '✓';
+            position: absolute;
+            left: 0;
+            color: var(--purple-light);
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">
+                <span class="logo-icon">🎓</span>
+                <span class="logo-text">Student Success Platform</span>
+            </div>
+            <ul class="nav-menu">
+                <li><a href="index.html" class="nav-link">Home</a></li>
+                <li><a href="problem.html" class="nav-link">Problem</a></li>
+                <li><a href="research.html" class="nav-link">Research</a></li>
+                <li><a href="solution.html" class="nav-link">Solution</a></li>
+                <li><a href="charter.html" class="nav-link">Charter</a></li>
+                <li><a href="architecture.html" class="nav-link">Architecture</a></li>
+                <li><a href="dashboard.html" class="nav-link">Dashboard</a></li>
+                <li><a href="ethics.html" class="nav-link">Ethics</a></li>
+                <li><a href="lessons.html" class="nav-link">Lessons</a></li>
+                <li><a href="screenshots.html" class="nav-link active">Screenshots</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-container">
+            <h1 class="hero-title">Platform Screenshots</h1>
+            <h2 class="hero-subtitle">Student Success Platform in Action</h2>
+            <p class="hero-description">Explore the actual working interface of our two-portal system</p>
+        </div>
+    </section>
+
+    <!-- Screenshots Section -->
+    <section class="summary-section">
+        <div class="container">
+            <h2 class="section-title">Advisor Portal Screenshots</h2>
+            
+            <div class="screenshot-gallery">
+                <!-- Login Page -->
+                <div class="screenshot-item">
+                    <img src="assets/images/screenshots/Login.png" alt="Login Page - Horizon State University" class="screenshot-image" onerror="this.style.display='none'">
+                    <div class="screenshot-caption">
+                        <h3>🔐 Login Page</h3>
+                        <p>Secure login interface for both students and advisors with role-based access. Clean, modern design with university branding.</p>
+                        <div class="feature-highlight">
+                            <strong>Features:</strong>
+                            <ul>
+                                <li>Role-based login (Student/Advisor)</li>
+                                <li>Secure authentication</li>
+                                <li>University branding</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advisor Overview Dashboard -->
+                <div class="screenshot-item">
+                    <img src="assets/images/screenshots/Advisor_Dashboard.png" alt="Advisor Overview Dashboard" class="screenshot-image" onerror="this.style.display='none'">
+                    <div class="screenshot-caption">
+                        <h3>📊 Advisor Overview Dashboard</h3>
+                        <p>Comprehensive overview with key performance indicators showing total students, at-risk students, average GPA, and active enrollments.</p>
+                        <div class="feature-highlight">
+                            <strong>Key Metrics:</strong>
+                            <ul>
+                                <li>Total Students: 1000</li>
+                                <li>At Risk Students: 389</li>
+                                <li>Average GPA: 3.02</li>
+                                <li>Active Enrollments: 995</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Students Status -->
+                <div class="screenshot-item">
+                    <img src="assets/images/screenshots/Student_status_in Advisor_dashboard.png" alt="Students Status Management" class="screenshot-image" onerror="this.style.display='none'">
+                    <div class="screenshot-caption">
+                        <h3>👥 Students Status Management</h3>
+                        <p>Detailed student list with filtering capabilities. View individual student information including GPA, credits, absences, and risk levels.</p>
+                        <div class="feature-highlight">
+                            <strong>Features:</strong>
+                            <ul>
+                                <li>Search by name or ID</li>
+                                <li>Filter by risk level and major</li>
+                                <li>Color-coded risk indicators</li>
+                                <li>Contact information display</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Course Management -->
+                <div class="screenshot-item">
+                    <img src="assets/images/screenshots/List_of_courses.png" alt="Course Management System" class="screenshot-image" onerror="this.style.display='none'">
+                    <div class="screenshot-caption">
+                        <h3>📚 Course Management</h3>
+                        <p>Advisor portal for managing course information including course codes, departments, credits, and descriptions.</p>
+                        <div class="feature-highlight">
+                            <strong>Courses Managed:</strong>
+                            <ul>
+                                <li>Principles of Programming (CS101)</li>
+                                <li>Object-Oriented Programming (CS110)</li>
+                                <li>Data Structures and Algorithms (CS210)</li>
+                                <li>Database Systems (CS350)</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Help Requests -->
+                <div class="screenshot-item">
+                    <img src="assets/images/screenshots/Students_requests_for_advisor.png" alt="Help Request Management" class="screenshot-image" onerror="this.style.display='none'">
+                    <div class="screenshot-caption">
+                        <h3>🔔 Help Request Management</h3>
+                        <p>Manage student help requests with search functionality and response tracking. View request details and advisor responses.</p>
+                        <div class="feature-highlight">
+                            <strong>Features:</strong>
+                            <ul>
+                                <li>Search student requests</li>
+                                <li>Google Sheets integration</li>
+                                <li>Response tracking</li>
+                                <li>Status management</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Analytics Dashboard -->
+                <div class="screenshot-item">
+                    <img src="assets/images/screenshots/Analysis.png" alt="Analytics Dashboard" class="screenshot-image" onerror="this.style.display='none'">
+                    <div class="screenshot-caption">
+                        <h3>📈 Analytics Dashboard</h3>
+                        <p>Comprehensive analytics with multiple visualizations including retention rates, GPA distribution, risk analysis, and student demographics.</p>
+                        <div class="feature-highlight">
+                            <strong>Analytics:</strong>
+                            <ul>
+                                <li>89% Retention Rate</li>
+                                <li>GPA Distribution Charts</li>
+                                <li>Risk Analysis by Major</li>
+                                <li>Year Distribution</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Advisor Profile -->
+                <div class="screenshot-item">
+                    <img src="assets/images/screenshots/Advisor_Profile.png" alt="Advisor Profile" class="screenshot-image" onerror="this.style.display='none'">
+                    <div class="screenshot-caption">
+                        <h3>👤 Advisor Profile</h3>
+                        <p>Profile management for advisors showing department, specialization, title, and contact information.</p>
+                        <div class="feature-highlight">
+                            <strong>Profile Info:</strong>
+                            <ul>
+                                <li>Department assignment</li>
+                                <li>Specialization details</li>
+                                <li>Contact information</li>
+                                <li>Edit capabilities</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <h2 class="section-title" style="margin-top: 4rem;">Student Portal Screenshots</h2>
+            
+            <div class="screenshot-gallery">
+                <!-- Student Overview -->
+                <div class="screenshot-item">
+                    <img src="assets/images/screenshots/Student_Dashboard.png" alt="Student Overview Dashboard" class="screenshot-image" onerror="this.style.display='none'">
+                    <div class="screenshot-caption">
+                        <h3>📊 Student Overview Dashboard</h3>
+                        <p>Student-facing dashboard showing academic metrics and financial information at a glance.</p>
+                        <div class="feature-highlight">
+                            <strong>Academic Metrics:</strong>
+                            <ul>
+                                <li>Current GPA display</li>
+                                <li>Credits progress (72/120)</li>
+                                <li>Attendance percentage</li>
+                                <li>Risk level indicator</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student Courses -->
+                <div class="screenshot-item">
+                    <img src="assets/images/screenshots/Student_course.png" alt="Student Course Enrollments" class="screenshot-image" onerror="this.style.display='none'">
+                    <div class="screenshot-caption">
+                        <h3>📖 Student Course Enrollments</h3>
+                        <p>View enrolled courses organized by term with easy navigation and selection.</p>
+                        <div class="feature-highlight">
+                            <strong>Features:</strong>
+                            <ul>
+                                <li>Term-based organization</li>
+                                <li>Course enrollment details</li>
+                                <li>Easy navigation</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Student Profile -->
+                <div class="screenshot-item">
+                    <img src="assets/images/screenshots/Student_Profile.png" alt="Student Profile" class="screenshot-image" onerror="this.style.display='none'">
+                    <div class="screenshot-caption">
+                        <h3>👤 Student Profile</h3>
+                        <p>Personal profile management showing student information including name, email, phone, major, year, and address.</p>
+                        <div class="feature-highlight">
+                            <strong>Profile Details:</strong>
+                            <ul>
+                                <li>Contact information</li>
+                                <li>Academic information</li>
+                                <li>Profile editing capability</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- My Advisor -->
+                <div class="screenshot-item">
+                    <img src="assets/images/screenshots/Student_Advisor.png" alt="My Advisor Section" class="screenshot-image" onerror="this.style.display='none'">
+                    <div class="screenshot-caption">
+                        <h3>🤝 My Advisor</h3>
+                        <p>Student view of assigned advisor with contact information and help request submission form.</p>
+                        <div class="feature-highlight">
+                            <strong>Features:</strong>
+                            <ul>
+                                <li>Advisor contact information</li>
+                                <li>Help request form</li>
+                                <li>Email notification system</li>
+                                <li>Direct communication channel</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Platform Highlights -->
+            <div style="margin-top: 4rem; background: rgba(167, 139, 250, 0.1); border: 2px solid var(--purple-border); border-radius: 12px; padding: 2rem;">
+                <h2 style="color: var(--purple-light); margin-bottom: 1.5rem;">Platform Highlights</h2>
+                <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(250px, 1fr)); gap: 1.5rem;">
+                    <div>
+                        <h3 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">🎨 Modern UI/UX</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem;">Clean, intuitive interface designed for both advisors and students</p>
+                    </div>
+                    <div>
+                        <h3 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">📊 Data Visualization</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem;">Comprehensive charts and analytics for informed decision-making</p>
+                    </div>
+                    <div>
+                        <h3 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">🔍 Advanced Filtering</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem;">Search and filter capabilities for efficient student management</p>
+                    </div>
+                    <div>
+                        <h3 style="color: var(--text-primary); font-size: 1.1rem; margin-bottom: 0.5rem;">📧 Communication Tools</h3>
+                        <p style="color: var(--text-secondary); font-size: 0.95rem;">Integrated help request system with email notifications</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Student Success Platform</h3>
+                    <p>Early Alert and Support System for Horizon State University</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Repository</h3>
+                    <p>Project documentation and resources</p>
+                </div>
+                <div class="footer-section">
+                    <h3>Project</h3>
+                    <p>Proactive Student Support System</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2025 Student Retention Analytics Team. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
